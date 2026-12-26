@@ -52,7 +52,7 @@ HKUDS_LightRAG_1785,HKUDS_LightRAG,https://github.com/HKUDS/LightRAG/issues/1785
 zylon-ai_private-gpt_517,zylon-ai_private-gpt,https://github.com/zylon-ai/private-gpt/issues/517,,SP-B,SP-B1,S5,RC-B,RC-B1,S5
 HKUDS_LightRAG_1813,HKUDS_LightRAG,https://github.com/HKUDS/LightRAG/issues/1813,https://github.com/HKUDS/LightRAG/pull/1815,SP-A,SP-A2 > A2.4,S4,RC-A,RC-A4 > A4.7,S4
 infiniflow_ragflow_4278,infiniflow_ragflow,https://github.com/infiniflow/ragflow/issues/4278,,SP-A,SP-A2 > A2.1,S1,RC-B,RC-B3,S5
-arc53_DocsGPT_1400,arc53_DocsGPT,https://github.com/arc53/DocsGPT/issues/1400,,SP-A,SP-A2 > A2.5,S5,RC-B,RC-B1,S5
+infiniflow_ragflow_4918,infiniflow_ragflow,https://github.com/infiniflow/ragflow/issues/4918,https://github.com/infiniflow/ragflow/pull/5361,SP-A,SP-A2 > A2.0,S0,RC-A,RC-A2,S3
 OSU-NLP-Group_HippoRAG_15,OSU-NLP-Group_HippoRAG,https://github.com/OSU-NLP-Group/HippoRAG/issues/15,,SP-A,SP-A2 > A2.1,S1,RC-B,RC-B1,S0
 arc53_DocsGPT_1400,arc53_DocsGPT,https://github.com/arc53/DocsGPT/issues/1400,,SP-A,SP-A2 > A2.5,S5,RC-B,RC-B1,S5
 infiniflow_ragflow_2749,infiniflow_ragflow,https://github.com/infiniflow/ragflow/issues/2749,https://github.com/infiniflow/ragflow/pull/2799,SP-A,SP-A2 > A2.0,S0,RC-A,RC-A1,S0
