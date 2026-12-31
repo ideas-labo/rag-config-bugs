@@ -5,14 +5,15 @@ This folder contains the dataset used for **RQ2: What commonly causes the config
 ## Files
 
 - `rq2_data.csv`: Root-cause annotations for all 654 issues.
+- [`rq2_issue_option_mapping.csv`](rq2_issue_option_mapping.csv) records 994 issue–option associations and their annotated pipeline stages.
 
-## Record Scope
+## Issue-level annotations (`rq2_data.csv`)
 
 - Total records: 654
 - Granularity: One row per issue
 - Key columns for joining with other datasets: `System`, `Issue URL`
 
-## Schema
+### Schema
 
 | Column                      | Description                                                           |
 | --------------------------- | --------------------------------------------------------------------- |
@@ -22,6 +23,21 @@ This folder contains the dataset used for **RQ2: What commonly causes the config
 | `Root Cause Sub-Category` | Fine-grained root cause taxonomy label.                               |
 | `Root Cause Stage`        | Pipeline stage where the root cause is introduced (`S0` to `S5`). |
 
-## Notes
+## Configuration options (`rq2_issue_option_mapping.csv`)
 
-- This file is a focused slice of the master dataset at the root-cause level.
+Each row pairs one issue with one configuration option. An issue involving several options appears once per option. The 994 rows cover 654 issues.
+
+| Column | Description |
+| --- | --- |
+| `issue` | URL of a single GitHub issue. |
+| `system` | Identifier of the RAG system. |
+| `option` | Configuration option name. |
+| `stage` | Pipeline stage annotated for this option in this issue, including the stage code and name (e.g., `S1: Indexing`). |
+
+Join `system` and `issue` to `System` and `Issue URL` in `rq2_data.csv`, respectively. An option's stage can differ from the issue's root cause stage.
+
+### Reproducing the option counts
+
+Trim leading and trailing whitespace from `option`, preserve case, and count distinct (`system`, `option`) pairs. This yields 607 options. The same name in two systems counts twice.
+
+For the stage distribution, assign each pair its most frequently annotated stage. If stages tie, choose the lowest stage number. This yields 131, 239, 25, 40, 34, and 138 options for S0 through S5, respectively.
