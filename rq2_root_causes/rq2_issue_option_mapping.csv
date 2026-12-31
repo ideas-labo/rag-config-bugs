@@ -1,0 +1,995 @@
+﻿issue,system,option,stage
+https://github.com/arc53/DocsGPT/issues/1699,arc53_DocsGPT,LLM_NAME,S5: Generation
+https://github.com/arc53/DocsGPT/issues/1697,arc53_DocsGPT,OPENAI_BASE_URL,S5: Generation
+https://github.com/arc53/DocsGPT/issues/1400,arc53_DocsGPT,LLM_NAME,S5: Generation
+https://github.com/arc53/DocsGPT/issues/1340,arc53_DocsGPT,history,S5: Generation
+https://github.com/arc53/DocsGPT/issues/1313,arc53_DocsGPT,retriever,S3: Retrieval
+https://github.com/arc53/DocsGPT/issues/948,arc53_DocsGPT,isNoneDoc,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/945,arc53_DocsGPT,LLM_NAME,S5: Generation
+https://github.com/arc53/DocsGPT/issues/938,arc53_DocsGPT,api_key,S0: Initialization
+https://github.com/arc53/DocsGPT/issues/932,arc53_DocsGPT,url,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/931,arc53_DocsGPT,VITE_API_HOST,S0: Initialization
+https://github.com/arc53/DocsGPT/issues/930,arc53_DocsGPT,LLM_NAME,S5: Generation
+https://github.com/arc53/DocsGPT/issues/884,arc53_DocsGPT,VECTOR_STORE,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/833,arc53_DocsGPT,LLM_NAME,S5: Generation
+https://github.com/arc53/DocsGPT/issues/800,arc53_DocsGPT,LLM_NAME,S5: Generation
+https://github.com/arc53/DocsGPT/issues/745,arc53_DocsGPT,EMBEDDINGS_NAME,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/562,arc53_DocsGPT,OPENAI_API_BASE,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/344,arc53_DocsGPT,OPENAI_API_BASE,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/276,arc53_DocsGPT,OPENAI_API_BASE,S1: Indexing
+https://github.com/arc53/DocsGPT/issues/195,arc53_DocsGPT,k,S3: Retrieval
+https://github.com/arc53/DocsGPT/issues/179,arc53_DocsGPT,VITE_API_HOST,S0: Initialization
+https://github.com/arc53/DocsGPT/issues/55,arc53_DocsGPT,chunk_size,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2849,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2846,eosphoros-ai_DB-GPT,input_variables,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2841,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2809,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2809,eosphoros-ai_DB-GPT,rag.storage.graph.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2809,eosphoros-ai_DB-GPT,rag.storage.full_text.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2777,eosphoros-ai_DB-GPT,profile.system_prompt_template,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2777,eosphoros-ai_DB-GPT,profile.constraints,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2766,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2764,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2751,eosphoros-ai_DB-GPT,rag.storage.graph.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2751,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2741,eosphoros-ai_DB-GPT,agent_name: DataScientist,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/2741,eosphoros-ai_DB-GPT,agent_name: Summarizer,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2728,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2728,eosphoros-ai_DB-GPT,language: zh,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2718,eosphoros-ai_DB-GPT,models.rerankers,S4: Post-Retrieval Processing
+https://github.com/eosphoros-ai/DB-GPT/issues/2714,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2710,eosphoros-ai_DB-GPT,rag.storage.graph.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2697,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2697,eosphoros-ai_DB-GPT,stream,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2694,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2694,eosphoros-ai_DB-GPT,prompt_code,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2689,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2637,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2636,eosphoros-ai_DB-GPT,models.rerankers,S4: Post-Retrieval Processing
+https://github.com/eosphoros-ai/DB-GPT/issues/2607,eosphoros-ai_DB-GPT,max_chunks_once_load,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2607,eosphoros-ai_DB-GPT,max_threads,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2595,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2576,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2562,eosphoros-ai_DB-GPT,agent.resource,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2562,eosphoros-ai_DB-GPT,metadata_storage.type,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2554,eosphoros-ai_DB-GPT,llm.provider,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2495,eosphoros-ai_DB-GPT,space_name,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/2475,eosphoros-ai_DB-GPT,schema_retrieve_top_k,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/2469,eosphoros-ai_DB-GPT,TuGraphStoreConfig,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2468,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2458,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2444,eosphoros-ai_DB-GPT,awel_flow_template,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2439,eosphoros-ai_DB-GPT,stream,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2437,eosphoros-ai_DB-GPT,chat_mode,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2430,eosphoros-ai_DB-GPT,api_keys,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2422,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2418,eosphoros-ai_DB-GPT,awel_flow_template,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2418,eosphoros-ai_DB-GPT,rag.storage.vector.type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2417,eosphoros-ai_DB-GPT,storage_type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2415,eosphoros-ai_DB-GPT,SILICONFLOW_API_KEY,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2400,eosphoros-ai_DB-GPT,vector_type,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2399,eosphoros-ai_DB-GPT,agent_name,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2391,eosphoros-ai_DB-GPT,resources,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/2353,eosphoros-ai_DB-GPT,max_iterations,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2344,eosphoros-ai_DB-GPT,rerank_model,S4: Post-Retrieval Processing
+https://github.com/eosphoros-ai/DB-GPT/issues/2321,eosphoros-ai_DB-GPT,rag.storage.graph.type: TuGraph,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2321,eosphoros-ai_DB-GPT,rag.storage.vector.type: Milvus,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2315,eosphoros-ai_DB-GPT,chat_session_database_selection,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/2288,eosphoros-ai_DB-GPT,team_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2287,eosphoros-ai_DB-GPT,service.web.database.type: sqlite,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2284,eosphoros-ai_DB-GPT,llm.provider: proxy/zhipu,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2284,eosphoros-ai_DB-GPT,http_proxy,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2284,eosphoros-ai_DB-GPT,https_proxy,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2261,eosphoros-ai_DB-GPT,team_mode,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2224,eosphoros-ai_DB-GPT,rag.storage.vector.type = chroma,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2219,eosphoros-ai_DB-GPT,MESSAGES_KEEP_START_ROUNDS,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2219,eosphoros-ai_DB-GPT,MESSAGES_KEEP_END_ROUNDS,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2214,eosphoros-ai_DB-GPT,rag.storage.graph,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2206,eosphoros-ai_DB-GPT,MESSAGES_KEEP_START_ROUNDS,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2206,eosphoros-ai_DB-GPT,MESSAGES_KEEP_END_ROUNDS,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2184,eosphoros-ai_DB-GPT,service.web.database,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2163,eosphoros-ai_DB-GPT,service.web.database,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2140,eosphoros-ai_DB-GPT,rag.storage.graph.type: TuGraph,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2136,eosphoros-ai_DB-GPT,ToolAssistantAgent.profile.write_memory_template,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2116,eosphoros-ai_DB-GPT,TUGRAPH_HOST,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2116,eosphoros-ai_DB-GPT,TUGRAPH_PORT,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2116,eosphoros-ai_DB-GPT,TUGRAPH_USERNAME,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2116,eosphoros-ai_DB-GPT,TUGRAPH_PASSWORD,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2068,eosphoros-ai_DB-GPT,llm.provider: proxyllm,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/2068,eosphoros-ai_DB-GPT,models.llms[].concurrency,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/2065,eosphoros-ai_DB-GPT,storage_type: Knowledge Graph,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/2065,eosphoros-ai_DB-GPT,metadata_storage,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/1990,eosphoros-ai_DB-GPT,rag.storage.full_text.type: ElasticSearch,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1751,eosphoros-ai_DB-GPT,knowledge_space.domain_type: Normal,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1748,eosphoros-ai_DB-GPT,embedding_model: proxy_tongyi,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1723,eosphoros-ai_DB-GPT,db_type,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/1714,eosphoros-ai_DB-GPT,llm_model: glm-4-9b-chat,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1704,eosphoros-ai_DB-GPT,GRAPH_EXTRACT_PT_CN,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1707,eosphoros-ai_DB-GPT,storage_type: Knowledge Graph,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1669,eosphoros-ai_DB-GPT,rag.storage.vector.type: Chroma,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1660,eosphoros-ai_DB-GPT,chat_scene,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1642,eosphoros-ai_DB-GPT,rag.storage.vector.type: ElasticSearch,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1636,eosphoros-ai_DB-GPT,provider,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1636,eosphoros-ai_DB-GPT,api_url,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1636,eosphoros-ai_DB-GPT,model_name,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1621,eosphoros-ai_DB-GPT,LLM_MODEL (command line),S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1621,eosphoros-ai_DB-GPT,LLM_MODEL (env file),S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1621,eosphoros-ai_DB-GPT,EMBEDDING_MODEL (env file),S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1600,eosphoros-ai_DB-GPT,llm.provider: vllm,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1581,eosphoros-ai_DB-GPT,storage_type: Knowledge Graph,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1571,eosphoros-ai_DB-GPT,MODEL_PATH,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1571,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1562,eosphoros-ai_DB-GPT,VECTOR_STORE_TYPE,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1546,eosphoros-ai_DB-GPT,vector_store_config,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1546,eosphoros-ai_DB-GPT,index_name,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1523,eosphoros-ai_DB-GPT,RerankModel,S4: Post-Retrieval Processing
+https://github.com/eosphoros-ai/DB-GPT/issues/1498,eosphoros-ai_DB-GPT,rerank,S4: Post-Retrieval Processing
+https://github.com/eosphoros-ai/DB-GPT/issues/1498,eosphoros-ai_DB-GPT,Rerank model,S4: Post-Retrieval Processing
+https://github.com/eosphoros-ai/DB-GPT/issues/1462,eosphoros-ai_DB-GPT,chat_mode: Chat DB,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1462,eosphoros-ai_DB-GPT,LLM_MODEL: Qwen1.5-14B-Chat,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1459,eosphoros-ai_DB-GPT,db_name (pointing to a PostgreSQL DB),S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1459,eosphoros-ai_DB-GPT,db_schema_name: test,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1453,eosphoros-ai_DB-GPT,chat_mode,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1453,eosphoros-ai_DB-GPT,LLM_MODEL: vicuna-7b-v1.5,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1441,eosphoros-ai_DB-GPT,provider: vllm,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/1441,eosphoros-ai_DB-GPT,LLM_MODEL: Meta-Llama-3-8B-Instruct,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1426,eosphoros-ai_DB-GPT,db_type: postgresql,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1394,eosphoros-ai_DB-GPT,model: zhipu,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1394,eosphoros-ai_DB-GPT,api_key,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/1390,eosphoros-ai_DB-GPT,db_type: mysql,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1390,eosphoros-ai_DB-GPT,db_name: dbgpt_test,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1389,eosphoros-ai_DB-GPT,db_type: mysql,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1352,eosphoros-ai_DB-GPT,db_type: clickhouse,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1307,eosphoros-ai_DB-GPT,db_type: doris,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1243,eosphoros-ai_DB-GPT,agent_mode: auto-plan,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/1240,eosphoros-ai_DB-GPT,db_type: mysql,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1240,eosphoros-ai_DB-GPT,db_character_set,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/1210,eosphoros-ai_DB-GPT,chunk_strategy,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1160,eosphoros-ai_DB-GPT,EMBEDDING_MODEL,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1143,eosphoros-ai_DB-GPT,LLM_MODEL: gemini_proxyllm,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1143,eosphoros-ai_DB-GPT,http_proxy (environmental),S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/1116,eosphoros-ai_DB-GPT,keep_start_rounds,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1116,eosphoros-ai_DB-GPT,keep_end_rounds,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1094,eosphoros-ai_DB-GPT,EMBEDDING_MODEL,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/1049,eosphoros-ai_DB-GPT,QUANTIZE_8bit,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/1021,eosphoros-ai_DB-GPT,vector_store_type: chroma,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/968,eosphoros-ai_DB-GPT,interaction_mode: ChatExcel,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/875,eosphoros-ai_DB-GPT,interaction_mode: ChatData,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/867,eosphoros-ai_DB-GPT,LLM_MODEL: chatgpt_proxyllm,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/863,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/840,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/840,eosphoros-ai_DB-GPT,chat_mode: ChatExcel,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/827,eosphoros-ai_DB-GPT,--host,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/827,eosphoros-ai_DB-GPT,--worker_register_host,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/821,eosphoros-ai_DB-GPT,MODEL_TYPE: vllm,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/821,eosphoros-ai_DB-GPT,LLM_MODEL: baichuan-13b,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/800,eosphoros-ai_DB-GPT,VECTOR_STORE_TYPE: milvus,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/798,eosphoros-ai_DB-GPT,LOCAL_DB_MANAGE,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/766,eosphoros-ai_DB-GPT,db_type: clickhouse,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/756,eosphoros-ai_DB-GPT,LLM_MODEL: tongyi_proxyllm,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/719,eosphoros-ai_DB-GPT,LANGUAGE,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/660,eosphoros-ai_DB-GPT,VECTOR_STORE_TYPE: Chroma,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/655,eosphoros-ai_DB-GPT,VECTOR_STORE_TYPE,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/655,eosphoros-ai_DB-GPT,WEAVIATE_URL,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/655,eosphoros-ai_DB-GPT,MILVUS_URL,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/654,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/644,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/644,eosphoros-ai_DB-GPT,llama_cpp_model_path,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/630,eosphoros-ai_DB-GPT,db_type: mysql,S1: Indexing
+https://github.com/eosphoros-ai/DB-GPT/issues/617,eosphoros-ai_DB-GPT,http_proxy (environmental),S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/597,eosphoros-ai_DB-GPT,MAX_GPU_MEMORY,S0: Initialization
+https://github.com/eosphoros-ai/DB-GPT/issues/563,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/563,eosphoros-ai_DB-GPT,llama_cpp_model_path,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/561,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/443,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/301,eosphoros-ai_DB-GPT,KNOWLEDGE_SEARCH_TOP_SIZE,S3: Retrieval
+https://github.com/eosphoros-ai/DB-GPT/issues/301,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/eosphoros-ai/DB-GPT/issues/252,eosphoros-ai_DB-GPT,LLM_MODEL,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/1880,HKUDS_LightRAG,retrieval.mode,S3: Retrieval
+https://github.com/HKUDS/LightRAG/issues/1880,HKUDS_LightRAG,llm.model,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/1858,HKUDS_LightRAG,rerank_model_func,S4: Post-Retrieval Processing
+https://github.com/HKUDS/LightRAG/issues/1813,HKUDS_LightRAG,ENABLE_RERANK,S4: Post-Retrieval Processing
+https://github.com/HKUDS/LightRAG/issues/1813,HKUDS_LightRAG,RERANK_MODEL,S4: Post-Retrieval Processing
+https://github.com/HKUDS/LightRAG/issues/1813,HKUDS_LightRAG,RERANK_BINDING_HOST,S4: Post-Retrieval Processing
+https://github.com/HKUDS/LightRAG/issues/1800,HKUDS_LightRAG,EMBEDDING_BINDING,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1800,HKUDS_LightRAG,EMBEDDING_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1800,HKUDS_LightRAG,AZURE_EMBEDDING_DEPLOYMENT,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1798,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1789,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1789,HKUDS_LightRAG,MAX_PARALLEL_INSERT,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1785,HKUDS_LightRAG,LIGHTRAG_VECTOR_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1745,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1745,HKUDS_LightRAG,WORKSPACE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1742,HKUDS_LightRAG,EMBEDDING_BINDING,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1742,HKUDS_LightRAG,EMBEDDING_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1742,HKUDS_LightRAG,EMBEDDING_BATCH_NUM,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1731,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1687,HKUDS_LightRAG,query_param.mode,S3: Retrieval
+https://github.com/HKUDS/LightRAG/issues/1687,HKUDS_LightRAG,query_param.original_query,S2: Query Transformation
+https://github.com/HKUDS/LightRAG/issues/1668,HKUDS_LightRAG,EMBEDDING_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1668,HKUDS_LightRAG,EMBEDDING_DIM,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1666,HKUDS_LightRAG,LIGHTRAG_KV_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1666,HKUDS_LightRAG,LIGHTRAG_VECTOR_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1630,HKUDS_LightRAG,TIMEOUT,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1613,HKUDS_LightRAG,LIGHTRAG_KV_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1594,HKUDS_LightRAG,LIGHTRAG_DOC_STATUS_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1574,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1573,HKUDS_LightRAG,namespace_prefix,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1569,HKUDS_LightRAG,kv_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1569,HKUDS_LightRAG,vector_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1567,HKUDS_LightRAG,addon_params.entity_types,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1567,HKUDS_LightRAG,LLM_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1565,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1565,HKUDS_LightRAG,MAX_PARALLEL_INSERT,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1560,HKUDS_LightRAG,llm_model_func,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/1536,HKUDS_LightRAG,LLM_BINDING,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1536,HKUDS_LightRAG,LLM_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1509,HKUDS_LightRAG,llm_model_name,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1509,HKUDS_LightRAG,embedding_func,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1498,HKUDS_LightRAG,embedding_func,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1495,HKUDS_LightRAG,--kv-storage,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1495,HKUDS_LightRAG,--graph-storage,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1495,HKUDS_LightRAG,POSTGRES_MAX_CONNECTIONS,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1438,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1429,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1386,HKUDS_LightRAG,LIGHTRAG_GRAPH_STORAGE,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1327,HKUDS_LightRAG,llm_model_func,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1321,HKUDS_LightRAG,LLM_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1306,HKUDS_LightRAG,LLM_BINDING,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1306,HKUDS_LightRAG,LLM_BINDING_HOST,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1251,HKUDS_LightRAG,param.mode,S3: Retrieval
+https://github.com/HKUDS/LightRAG/issues/1211,HKUDS_LightRAG,namespace-prefix,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1241,HKUDS_LightRAG,kv_storage,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1189,HKUDS_LightRAG,ids,S3: Retrieval
+https://github.com/HKUDS/LightRAG/issues/1179,HKUDS_LightRAG,graph_storage,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1176,HKUDS_LightRAG,graph_storage,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1155,HKUDS_LightRAG,WORKERS,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1144,HKUDS_LightRAG,LIGHTRAG_VECTOR_STORAGE,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/1099,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1094,HKUDS_LightRAG,LLM_MODEL,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1094,HKUDS_LightRAG,chunk_size,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1094,HKUDS_LightRAG,chunk_overlap_token_size,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1089,HKUDS_LightRAG,doc_status_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1089,HKUDS_LightRAG,kv_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1088,HKUDS_LightRAG,kv_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1088,HKUDS_LightRAG,doc_status_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1088,HKUDS_LightRAG,vector_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1086,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1086,HKUDS_LightRAG,kv_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1082,HKUDS_LightRAG,embedding_dim,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1082,HKUDS_LightRAG,llm_model_max_token_size,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/1076,HKUDS_LightRAG,kv_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1076,HKUDS_LightRAG,doc_status_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1076,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1076,HKUDS_LightRAG,vector_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1059,HKUDS_LightRAG,vector_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/1044,HKUDS_LightRAG,llm_model_func,S2: Query Transformation
+https://github.com/HKUDS/LightRAG/issues/951,HKUDS_LightRAG,max_parallel_insert,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/945,HKUDS_LightRAG,llm_model_func,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/945,HKUDS_LightRAG,llm_model_name,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/945,HKUDS_LightRAG,enable_llm_cache,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/936,HKUDS_LightRAG,EMBEDDING_DIM,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/915,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/838,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/767,HKUDS_LightRAG,kv_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/767,HKUDS_LightRAG,doc_status_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/767,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/767,HKUDS_LightRAG,vector_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/680,HKUDS_LightRAG,llm_model_func,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/680,HKUDS_LightRAG,embedding_func,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/680,HKUDS_LightRAG,AZURE_OPENAI_ENDPOINT,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/680,HKUDS_LightRAG,AZURE_OPENAI_API_KEY,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/680,HKUDS_LightRAG,AZURE_OPENAI_API_VERSION,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/677,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/676,HKUDS_LightRAG,param.mode,S3: Retrieval
+https://github.com/HKUDS/LightRAG/issues/625,HKUDS_LightRAG,LLM_BINDING,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/625,HKUDS_LightRAG,LLM_BINDING_HOST,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/625,HKUDS_LightRAG,LLM_BINDING_API_KEY,S5: Generation
+https://github.com/HKUDS/LightRAG/issues/606,HKUDS_LightRAG,graph_storage,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/249,HKUDS_LightRAG,llm_model_func,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/249,HKUDS_LightRAG,llm_model_name,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/249,HKUDS_LightRAG,embedding_func,S1: Indexing
+https://github.com/HKUDS/LightRAG/issues/21,HKUDS_LightRAG,llm_model_func,S0: Initialization
+https://github.com/HKUDS/LightRAG/issues/11,HKUDS_LightRAG,tiktoken_model_name,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/9089,infiniflow_ragflow,Infinity Docker image version,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/9089,infiniflow_ragflow,RAGFLOW_IMAGE,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8965,infiniflow_ragflow,docker-compose service activation (sandbox-executor-manager),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8965,infiniflow_ragflow,SANDBOX_ENABLED,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8960,infiniflow_ragflow,embedding_model.api_key,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8960,infiniflow_ragflow,embedding_model.base_url,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8926,infiniflow_ragflow,user_default_llm.default_models.chat_model,S5: Generation
+https://github.com/infiniflow/ragflow/issues/8926,infiniflow_ragflow,llm_factories.json:llm.llm_name,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8909,infiniflow_ragflow,chat_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8909,infiniflow_ragflow,[Missing] graphrag_timeout,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8840,infiniflow_ragflow,image2text_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8804,infiniflow_ragflow,chunking_method (NAIVE),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8804,infiniflow_ragflow,[Missing] separate_tables_in_markdown,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8719,infiniflow_ragflow,chunking_method (NAIVE),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8630,infiniflow_ragflow,chunking_method (general),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8630,infiniflow_ragflow,chunk_size,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8656,infiniflow_ragflow,filename_embd_weight,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8602,infiniflow_ragflow,task_page_size,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8588,infiniflow_ragflow,--mcp-base-url (translated to --base_url),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8556,infiniflow_ragflow,parser_config.chunk_token_count,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8503,infiniflow_ragflow,knowledge_base.embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8497,infiniflow_ragflow,ExeSql.top_n,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/8467,infiniflow_ragflow,user_default_llm.factory,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8467,infiniflow_ragflow,user_default_llm.default_models.chat_model,S5: Generation
+https://github.com/infiniflow/ragflow/issues/8462,infiniflow_ragflow,important_kwd,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8462,infiniflow_ragflow,question_kwd,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8455,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8443,infiniflow_ragflow,EMBEDDING_BATCH_SIZE,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8443,infiniflow_ragflow,embedding_model (Qwen via OpenAI-API-Compatible),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8419,infiniflow_ragflow,keywords_similarity_weight,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/8419,infiniflow_ragflow,vector_similarity_weight,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/8369,infiniflow_ragflow,agent_workflow_start_node.parameter_type (kb vs. line),S5: Generation
+https://github.com/infiniflow/ragflow/issues/8360,infiniflow_ragflow,embedding_model (SILICONFLOW),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8319,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8297,infiniflow_ragflow,llm.base_url,S5: Generation
+https://github.com/infiniflow/ragflow/issues/8297,infiniflow_ragflow,llm.api_key,S5: Generation
+https://github.com/infiniflow/ragflow/issues/8227,infiniflow_ragflow,model_provider (NovitaAI),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8227,infiniflow_ragflow,api_key,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/8226,infiniflow_ragflow,SANDBOX_ENABLED,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8226,infiniflow_ragflow,sandbox-executor-manager hostname,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/8208,infiniflow_ragflow,DOC_ENGINE,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8208,infiniflow_ragflow,pagerank,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/8193,infiniflow_ragflow,parser_config.chunk_token_count,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8193,infiniflow_ragflow,parser_config.chunk_token_num,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8189,infiniflow_ragflow,model,S2: Query Transformation
+https://github.com/infiniflow/ragflow/issues/8143,infiniflow_ragflow,model,S5: Generation
+https://github.com/infiniflow/ragflow/issues/8134,infiniflow_ragflow,知识图谱-实体归一化 (Knowledge Graph - Entity Normalization),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8109,infiniflow_ragflow,chunk_method,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8109,infiniflow_ragflow,PDF parser (layout_recognize),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8097,infiniflow_ragflow,model (qwen-vl-plus),S5: Generation
+https://github.com/infiniflow/ragflow/issues/8059,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8057,infiniflow_ragflow,DataSet.name,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/8033,infiniflow_ragflow,stream,S5: Generation
+https://github.com/infiniflow/ragflow/issues/8025,infiniflow_ragflow,VolcEngine.EndpointID,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7980,infiniflow_ragflow,image2txt_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7980,infiniflow_ragflow,api_base,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7952,infiniflow_ragflow,parser_config,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7952,infiniflow_ragflow,filename_embd_weight,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7908,infiniflow_ragflow,agent_workflow.Retrieval.output,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7897,infiniflow_ragflow,invoke_timeout,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7879,infiniflow_ragflow,graphrag.method,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7868,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7868,infiniflow_ragflow,filename_embd_weight,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7830,infiniflow_ragflow,message_history_window_size,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7824,infiniflow_ragflow,delimiter,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7824,infiniflow_ragflow,chunk_token_num,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7803,infiniflow_ragflow,rerank_model,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/7791,infiniflow_ragflow,llm.model_name,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7790,infiniflow_ragflow,chunk_token_num,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7725,infiniflow_ragflow,exeSQL.loop,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7725,infiniflow_ragflow,text2sql_model,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7702,infiniflow_ragflow,top_n,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7702,infiniflow_ragflow,max_tokens,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7667,infiniflow_ragflow,status,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7667,infiniflow_ragflow,enable,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7667,infiniflow_ragflow,enabled,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7644,infiniflow_ragflow,DB_TYPE (PostgreSQL),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7592,infiniflow_ragflow,page_size,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7567,infiniflow_ragflow,id (of a chunk),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7556,infiniflow_ragflow,dataset_ids,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7556,infiniflow_ragflow,document_ids,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7556,infiniflow_ragflow,similarity_threshold,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7542,infiniflow_ragflow,base_url (Ollama),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7518,infiniflow_ragflow,OLLAMA_KEEP_ALIVE,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7518,infiniflow_ragflow,num_ctx (context size),S5: Generation
+https://github.com/infiniflow/ragflow/issues/7466,infiniflow_ragflow,layout_recognize (Visual model detected),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7449,infiniflow_ragflow,MEM_LIMIT,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7449,infiniflow_ragflow,layout_recognize,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7428,infiniflow_ragflow,embedding type,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7412,infiniflow_ragflow,"parser_id: ""Table""",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7412,infiniflow_ragflow,parser_config.field_map,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7387,infiniflow_ragflow,"parser_config.layout_recognize: ""DeepDOC""",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7371,infiniflow_ragflow,"layout_recognize: ""DeepDOC""",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7371,infiniflow_ragflow,drop=True,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7347,infiniflow_ragflow,dataset_ids,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7321,infiniflow_ragflow,--mcp-host,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7321,infiniflow_ragflow,--mcp-port,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7321,infiniflow_ragflow,--mcp-base-url,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7321,infiniflow_ragflow,--mcp-mode,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7321,infiniflow_ragflow,--mcp-host-api-key,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7282,infiniflow_ragflow,api_endpoint_url,S2: Query Transformation
+https://github.com/infiniflow/ragflow/issues/7282,infiniflow_ragflow,authorization_token_type,S2: Query Transformation
+https://github.com/infiniflow/ragflow/issues/7277,infiniflow_ragflow,"llm_id: ""Qwen-vl-plus""",S5: Generation
+https://github.com/infiniflow/ragflow/issues/7249,infiniflow_ragflow,--mcp-host,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7249,infiniflow_ragflow,--mcp-port,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7249,infiniflow_ragflow,--mcp-base-url,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7249,infiniflow_ragflow,--mcp-mode,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7249,infiniflow_ragflow,--mcp-script-path,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/7237,infiniflow_ragflow,knowledge_base_id (kb_id),S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/7198,infiniflow_ragflow,graphrag.use_graphrag,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7184,infiniflow_ragflow,"chunk_method: ""knowledge_graph""",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7153,infiniflow_ragflow,LM_TIMEOUT_SECONDS,S5: Generation
+https://github.com/infiniflow/ragflow/issues/7095,infiniflow_ragflow,"kb_id: """"",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/7019,infiniflow_ragflow,parser_config.raptor.user_raptor,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6945,infiniflow_ragflow,img2txt_id (vlm model),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6931,infiniflow_ragflow,llm.api_key,S5: Generation
+https://github.com/infiniflow/ragflow/issues/6862,infiniflow_ragflow,xinference_reranker.base_url,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/6835,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6835,infiniflow_ragflow,graphrag.method,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6803,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6803,infiniflow_ragflow,llm_id (local model),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6786,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6786,infiniflow_ragflow,graphrag.method,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6784,infiniflow_ragflow,layout_recognize: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6752,infiniflow_ragflow,document_ids,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/6741,infiniflow_ragflow,similarity_threshold,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/6685,infiniflow_ragflow,raptor.use_raptor: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6653,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6653,infiniflow_ragflow,graphrag.resolution: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6653,infiniflow_ragflow,graphrag.community: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6624,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6607,infiniflow_ragflow,DOC_ENGINE,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/6607,infiniflow_ragflow,chunk_ids: [],S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6584,infiniflow_ragflow,num_ctx,S5: Generation
+https://github.com/infiniflow/ragflow/issues/6570,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6570,infiniflow_ragflow,graphrag.resolution: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6570,infiniflow_ragflow,graphrag.entity_types,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6491,infiniflow_ragflow,stream: true,S5: Generation
+https://github.com/infiniflow/ragflow/issues/6491,infiniflow_ragflow,llm_id (reasoning model),S5: Generation
+https://github.com/infiniflow/ragflow/issues/6308,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6308,infiniflow_ragflow,llm.max_tokens,S5: Generation
+https://github.com/infiniflow/ragflow/issues/6066,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/6066,infiniflow_ragflow,"DOC_ENGINE: ""elasticsearch""",S0: Initialization
+https://github.com/infiniflow/ragflow/issues/6031,infiniflow_ragflow,document_id,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5839,infiniflow_ragflow,dataset_ids,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/5761,infiniflow_ragflow,raptor.use_raptor: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5761,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5713,infiniflow_ragflow,"parser_id: ""DeepDOC""",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5700,infiniflow_ragflow,Multi-turn optimization (enabled),S2: Query Transformation
+https://github.com/infiniflow/ragflow/issues/5600,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5600,infiniflow_ragflow,graphrag.resolution: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5575,infiniflow_ragflow,graphrag.use_graphrag: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5575,infiniflow_ragflow,graphrag.resolution: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5575,infiniflow_ragflow,graphrag.community: true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5418,infiniflow_ragflow,Begin component inputs,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/5382,infiniflow_ragflow,delimiter,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5346,infiniflow_ragflow,parser_config.raptor.use_raptor,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/5346,infiniflow_ragflow,GRAPH_EXTRACTOR_MAX_WORKERS,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/5261,infiniflow_ragflow,rerank_model.provider (Ollama),S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/5261,infiniflow_ragflow,rerank_model.name,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/5166,infiniflow_ragflow,knowledge_base.embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4968,infiniflow_ragflow,parser_config.graphrag.use_graphrag,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4968,infiniflow_ragflow,knowledge_graph.node_limit (hardcoded),S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/4968,infiniflow_ragflow,knowledge_graph.edge_limit (hardcoded),S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/4918,infiniflow_ragflow,knowledge_base.permission (team_sharing),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4885,infiniflow_ragflow,API:stream (false),S5: Generation
+https://github.com/infiniflow/ragflow/issues/4749,infiniflow_ragflow,parser_config.graphrag.use_graphrag,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4749,infiniflow_ragflow,elasticsearch.script.max_compilations_rate (implicated),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4678,infiniflow_ragflow,tongyi_tts_model.api_key,S5: Generation
+https://github.com/infiniflow/ragflow/issues/4664,infiniflow_ragflow,parser_config.layout_recognize (DeepDOC),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4647,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4647,infiniflow_ragflow,infinity.image_version (in docker-compose),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4633,infiniflow_ragflow,parser_id (paper),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4633,infiniflow_ragflow,"img2txt_id (e.g., glm-4v-flash)",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4567,infiniflow_ragflow,embedding_model.provider (Together.AI),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4567,infiniflow_ragflow,embedding_model.api_key,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4464,infiniflow_ragflow,parser_id (qa),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4379,infiniflow_ragflow,user.default_llm_id,S5: Generation
+https://github.com/infiniflow/ragflow/issues/4379,infiniflow_ragflow,user.default_embd_id,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4374,infiniflow_ragflow,"llm_id (e.g., deepseek)",S5: Generation
+https://github.com/infiniflow/ragflow/issues/4331,infiniflow_ragflow,parser_config.layout_recognize (DeepDOC),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4278,infiniflow_ragflow,system_settings.default_chat_model,S5: Generation
+https://github.com/infiniflow/ragflow/issues/4278,infiniflow_ragflow,parser_config.auto_keywords,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4278,infiniflow_ragflow,parser_config.auto_questions,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4230,infiniflow_ragflow,parser_config.layout_recognize (DeepDOC),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4189,infiniflow_ragflow,parser_id = 'presentation',S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4180,infiniflow_ragflow,parser_config.graphrag.use_graphrag,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4164,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4164,infiniflow_ragflow,infinity.image_version (in docker-compose),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4164,infiniflow_ragflow,infinity-sdk.version (in pyproject.toml),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4163,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4163,infiniflow_ragflow,infinity.image_version (in docker-compose),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4163,infiniflow_ragflow,infinity-sdk.version (in pyproject.toml),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4160,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4141,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4126,infiniflow_ragflow,parser_config.raptor.use_raptor,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4124,infiniflow_ragflow,mysql.image_version (in docker-compose),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4124,infiniflow_ragflow,mysql_data (docker volume),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4122,infiniflow_ragflow,nginx.client_max_body_size,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4122,infiniflow_ragflow,flask.MAX_CONTENT_LENGTH,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4120,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4120,infiniflow_ragflow,parser_config.graphrag.use_graphrag,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4120,infiniflow_ragflow,infinity.image_version (in docker-compose),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/4109,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/4003,infiniflow_ragflow,"parser_id (e.g., laws, book)",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3910,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3905,infiniflow_ragflow,parser_id (knowledge_graph),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3883,infiniflow_ragflow,parser_config.raptor.use_raptor,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3820,infiniflow_ragflow,embedding_model.provider (OpenAI-API-Compatible via LiteLLM),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3820,infiniflow_ragflow,embedding_model.base_url,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3816,infiniflow_ragflow,"embedding_model (e.g., voyage-3)",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3814,infiniflow_ragflow,embedding_model.name,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3811,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3811,infiniflow_ragflow,infinity.image_version (in docker-compose),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/3799,infiniflow_ragflow,embedding_model.batch_size,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3772,infiniflow_ragflow,chat.dataset_ids,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/3729,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3700,infiniflow_ragflow,rerank_model.provider (OpenAI-API-Compatible),S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/3700,infiniflow_ragflow,rerank_model.name,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/3696,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3679,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3657,infiniflow_ragflow,embd_id (Baichuan-Text-Embedding@BaiChuan),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3623,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3596,infiniflow_ragflow,DOC_ENGINE (infinity),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3570,infiniflow_ragflow,SDK:session.ask(stream=False),S5: Generation
+https://github.com/infiniflow/ragflow/issues/3538,infiniflow_ragflow,parser_id (knowledge_graph),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3384,infiniflow_ragflow,llm_factory (Cohere vs. cohere),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/3308,infiniflow_ragflow,llm_id (Anthropic model),S5: Generation
+https://github.com/infiniflow/ragflow/issues/3299,infiniflow_ragflow,parser_id (knowledge_graph),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3273,infiniflow_ragflow,parser_id (knowledge_graph),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3263,infiniflow_ragflow,llm_id (Anthropic model),S5: Generation
+https://github.com/infiniflow/ragflow/issues/3253,infiniflow_ragflow,user_management (multiple accounts),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/3173,infiniflow_ragflow,RAGFLOW_IMAGE (dev-slim),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/3153,infiniflow_ragflow,parser_id (knowledge_graph),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3151,infiniflow_ragflow,parser_id (knowledge_graph),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/3024,infiniflow_ragflow,host.elasticsearch.cluster_nodes,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/3024,infiniflow_ragflow,host.elasticsearch.jvm_heap_size,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/3024,infiniflow_ragflow,host.elasticsearch.memory_lock,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/2997,infiniflow_ragflow,"embedding_model (implicated, possibly Cohere reranker used as embedder)",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2948,infiniflow_ragflow,llm_id (OpenAI model),S5: Generation
+https://github.com/infiniflow/ragflow/issues/2794,infiniflow_ragflow,llm_factory,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2794,infiniflow_ragflow,model_type,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2765,infiniflow_ragflow,llm_factory,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2765,infiniflow_ragflow,model_name,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2749,infiniflow_ragflow,llm_factory,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/2749,infiniflow_ragflow,model_name,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2749,infiniflow_ragflow,api_version,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2739,infiniflow_ragflow,STORAGE_IMPL=AZURE_SAS (environment variable),S0: Initialization
+https://github.com/infiniflow/ragflow/issues/2739,infiniflow_ragflow,azure.container_url (in service_conf.yaml),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2739,infiniflow_ragflow,azure.sas_token (in service_conf.yaml),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2720,infiniflow_ragflow,llm_factory,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2720,infiniflow_ragflow,model_name,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2575,infiniflow_ragflow,rerank_model,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/2552,infiniflow_ragflow,rerank_model,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/2545,infiniflow_ragflow,agent.dsl.components[].downstream (rewrite -> retrieval connection),S2: Query Transformation
+https://github.com/infiniflow/ragflow/issues/2506,infiniflow_ragflow,llm_factory,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2506,infiniflow_ragflow,model_name,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2463,infiniflow_ragflow,embedding_model_provider,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2463,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2402,infiniflow_ragflow,embedding_model_provider,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2402,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2402,infiniflow_ragflow,batch_size,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2362,infiniflow_ragflow,refine_multiturn,S2: Query Transformation
+https://github.com/infiniflow/ragflow/issues/2359,infiniflow_ragflow,llm_factory,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/2270,infiniflow_ragflow,llm_factory,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2270,infiniflow_ragflow,model_name,S5: Generation
+https://github.com/infiniflow/ragflow/issues/2270,infiniflow_ragflow,knowledge_graph_creation,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2231,infiniflow_ragflow,rerank_model_provider,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/2231,infiniflow_ragflow,rerank_model,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/2198,infiniflow_ragflow,parser_config.layout_recognize (when using vision models),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2198,infiniflow_ragflow,"llm_id (CV model, e.g., 'glm-4v@ZHIPU-AI')",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2085,infiniflow_ragflow,parser_config.graphrag.use_graphrag = true,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2085,infiniflow_ragflow,llm_id (chat model for knowledge graph generation),S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2053,infiniflow_ragflow,chunk_method: knowledge_graph,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/2053,infiniflow_ragflow,system_model_settings,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/1968,infiniflow_ragflow,llm_factory,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/1968,infiniflow_ragflow,llm_name,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1958,infiniflow_ragflow,"embedding_model (e.g., 'text-embedding-3-small@OpenAI')",S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1861,infiniflow_ragflow,chunk_method: knowledge_graph,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1848,infiniflow_ragflow,llm_factory: LocalAI,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/1848,infiniflow_ragflow,base_url,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1835,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1800,infiniflow_ragflow,parser_id: knowledge_graph,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1769,infiniflow_ragflow,llm_factory: Ollama,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1769,infiniflow_ragflow,top_p,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1726,infiniflow_ragflow,llm_factory,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/1726,infiniflow_ragflow,model_type: vision2text,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1704,infiniflow_ragflow,parser: General,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1627,infiniflow_ragflow,parser: Book,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1522,infiniflow_ragflow,llm_factory: Xinference,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/1522,infiniflow_ragflow,model_type: rerank,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/1522,infiniflow_ragflow,model_name: bge-reranker-v2-m3,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/1475,infiniflow_ragflow,parser: Table,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1472,infiniflow_ragflow,message_history_window_size,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1436,infiniflow_ragflow,max_tokens,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1407,infiniflow_ragflow,parser: General,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1407,infiniflow_ragflow,parser: Law,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1403,infiniflow_ragflow,max_tokens,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1402,infiniflow_ragflow,llm_factory: Azure-OpenAI,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/1402,infiniflow_ragflow,base_url,S5: Generation
+https://github.com/infiniflow/ragflow/issues/1395,infiniflow_ragflow,top_k,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/1340,infiniflow_ragflow,top_n,S3: Retrieval
+https://github.com/infiniflow/ragflow/issues/1288,infiniflow_ragflow,embedding_model: BAAI/bge-large-zh-v1.5,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1288,infiniflow_ragflow,rerank_model: BAAI/bge-reranker-v2-m3,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/1250,infiniflow_ragflow,parser: Table,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1210,infiniflow_ragflow,parser: Presentation,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/1159,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/995,infiniflow_ragflow,api_key,S0: Initialization
+https://github.com/infiniflow/ragflow/issues/995,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/994,infiniflow_ragflow,embedding_model_provider: Tongyi-Qianwen,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/994,infiniflow_ragflow,embedding_model: text-embedding-v2,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/991,infiniflow_ragflow,rerank_model: maidalun1020/bce-reranker-base_v1,S4: Post-Retrieval Processing
+https://github.com/infiniflow/ragflow/issues/980,infiniflow_ragflow,llm_factory: Ollama,S5: Generation
+https://github.com/infiniflow/ragflow/issues/963,infiniflow_ragflow,parser: Book,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/922,infiniflow_ragflow,use_raptor,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/834,infiniflow_ragflow,llm_factory: Ollama,S5: Generation
+https://github.com/infiniflow/ragflow/issues/651,infiniflow_ragflow,parser: General,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/509,infiniflow_ragflow,chunk_method: Book,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/502,infiniflow_ragflow,parser: Paper,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/477,infiniflow_ragflow,llm_factory: Ollama,S5: Generation
+https://github.com/infiniflow/ragflow/issues/436,infiniflow_ragflow,chunk_method: Laws,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/423,infiniflow_ragflow,chunk_method: Laws,S1: Indexing
+https://github.com/infiniflow/ragflow/issues/265,infiniflow_ragflow,llm: ChatGLM,S5: Generation
+https://github.com/infiniflow/ragflow/issues/209,infiniflow_ragflow,embedding_model,S1: Indexing
+https://github.com/labring/FastGPT/issues/4906,labring_FastGPT,customPdfParse,S1: Indexing
+https://github.com/labring/FastGPT/issues/4879,labring_FastGPT,OPENAI_BASE_URL,S5: Generation
+https://github.com/labring/FastGPT/issues/4846,labring_FastGPT,usingReRank,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/4846,labring_FastGPT,rerankModel,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/4840,labring_FastGPT,stream,S5: Generation
+https://github.com/labring/FastGPT/issues/4829,labring_FastGPT,usedInClassify,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/4770,labring_FastGPT,REDIS_URL,S0: Initialization
+https://github.com/labring/FastGPT/issues/4738,labring_FastGPT,usedInQueryExtension,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/4738,labring_FastGPT,stream,S5: Generation
+https://github.com/labring/FastGPT/issues/4653,labring_FastGPT,REDIS_URL,S0: Initialization
+https://github.com/labring/FastGPT/issues/4481,labring_FastGPT,maxRunToolTimes,S5: Generation
+https://github.com/labring/FastGPT/issues/4255,labring_FastGPT,rerankModel,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/4034,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/4023,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/4023,labring_FastGPT,toolChoice,S5: Generation
+https://github.com/labring/FastGPT/issues/3835,labring_FastGPT,customPdfParse,S1: Indexing
+https://github.com/labring/FastGPT/issues/3793,labring_FastGPT,vectorModels,S1: Indexing
+https://github.com/labring/FastGPT/issues/3791,labring_FastGPT,llmModels,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/3791,labring_FastGPT,usedInExtractFields,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/3705,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/3695,labring_FastGPT,searchMode,S3: Retrieval
+https://github.com/labring/FastGPT/issues/3694,labring_FastGPT,rerankModel,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/3474,labring_FastGPT,requestAuth,S0: Initialization
+https://github.com/labring/FastGPT/issues/3017,labring_FastGPT,llmModels,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/3017,labring_FastGPT,usedInExtractFields,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/2942,labring_FastGPT,maxContext,S5: Generation
+https://github.com/labring/FastGPT/issues/2929,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/2918,labring_FastGPT,stream,S5: Generation
+https://github.com/labring/FastGPT/issues/2899,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/2895,labring_FastGPT,向量数据库类型 (Vector Database Type),S1: Indexing
+https://github.com/labring/FastGPT/issues/2780,labring_FastGPT,maxContext,S5: Generation
+https://github.com/labring/FastGPT/issues/2770,labring_FastGPT,maxContext,S5: Generation
+https://github.com/labring/FastGPT/issues/2662,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/2519,labring_FastGPT,model (for tool choice),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/2519,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/2519,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/2416,labring_FastGPT,defaultConfig.dimensions,S1: Indexing
+https://github.com/labring/FastGPT/issues/2289,labring_FastGPT,defaultConfig.enable_search,S5: Generation
+https://github.com/labring/FastGPT/issues/2105,labring_FastGPT,llmModels[].model,S5: Generation
+https://github.com/labring/FastGPT/issues/2105,labring_FastGPT,API Key (for external forwarding service),S0: Initialization
+https://github.com/labring/FastGPT/issues/1933,labring_FastGPT,model (for query classification),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1933,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1933,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1823,labring_FastGPT,usedInToolCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1823,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1823,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1811,labring_FastGPT,usedInToolCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1811,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1811,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1772,labring_FastGPT,scheduleTrigger,S0: Initialization
+https://github.com/labring/FastGPT/issues/1719,labring_FastGPT,model,S5: Generation
+https://github.com/labring/FastGPT/issues/1704,labring_FastGPT,pluginModule (workflow node),S0: Initialization
+https://github.com/labring/FastGPT/issues/1700,labring_FastGPT,temperature,S5: Generation
+https://github.com/labring/FastGPT/issues/1700,labring_FastGPT,maxTemperature,S5: Generation
+https://github.com/labring/FastGPT/issues/1700,labring_FastGPT,llmModels[].model,S5: Generation
+https://github.com/labring/FastGPT/issues/1668,labring_FastGPT,usedInToolCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1668,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1668,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1641,labring_FastGPT,model (for content extraction),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1641,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1641,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1628,labring_FastGPT,maxContext,S1: Indexing
+https://github.com/labring/FastGPT/issues/1628,labring_FastGPT,quoteMaxToken,S1: Indexing
+https://github.com/labring/FastGPT/issues/1628,labring_FastGPT,datasetProcess,S1: Indexing
+https://github.com/labring/FastGPT/issues/1616,labring_FastGPT,model,S5: Generation
+https://github.com/labring/FastGPT/issues/1616,labring_FastGPT,vision,S5: Generation
+https://github.com/labring/FastGPT/issues/1600,labring_FastGPT,model (for Query Optimization),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1596,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1596,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1596,labring_FastGPT,model,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1571,labring_FastGPT,ifElseNode (as loop controller),S0: Initialization
+https://github.com/labring/FastGPT/issues/1560,labring_FastGPT,model,S5: Generation
+https://github.com/labring/FastGPT/issues/1560,labring_FastGPT,vision,S5: Generation
+https://github.com/labring/FastGPT/issues/1532,labring_FastGPT,model (for content extraction),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1532,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1532,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1514,labring_FastGPT,model (for tool calling),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1514,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1514,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1462,labring_FastGPT,maxContext (in config.json),S5: Generation
+https://github.com/labring/FastGPT/issues/1462,labring_FastGPT,maxResponse (in config.json),S5: Generation
+https://github.com/labring/FastGPT/issues/1462,labring_FastGPT,history (in workflow),S5: Generation
+https://github.com/labring/FastGPT/issues/1460,labring_FastGPT,usedInClassify,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1460,labring_FastGPT,usedInExtractFields,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1460,labring_FastGPT,usedInQueryExtension,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1449,labring_FastGPT,model (for tool calling),S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1449,labring_FastGPT,toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1449,labring_FastGPT,functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1335,labring_FastGPT,llmModels,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1271,labring_FastGPT,rerank_model_url,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/1253,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/1188,labring_FastGPT,max_tokens,S5: Generation
+https://github.com/labring/FastGPT/issues/1156,labring_FastGPT,usedInToolCall: true,S5: Generation
+https://github.com/labring/FastGPT/issues/1156,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/1085,labring_FastGPT,rerankModel.requestUrl,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/1038,labring_FastGPT,llmModels,S5: Generation
+https://github.com/labring/FastGPT/issues/1032,labring_FastGPT,llmModels.model,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1032,labring_FastGPT,llmModels.usedInClassify,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1032,labring_FastGPT,llmModels.toolChoice,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/1032,labring_FastGPT,llmModels.functionCall,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/961,labring_FastGPT,reRankModels,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/937,labring_FastGPT,vectorModels.model,S1: Indexing
+https://github.com/labring/FastGPT/issues/937,labring_FastGPT,vectorModels.maxToken,S1: Indexing
+https://github.com/labring/FastGPT/issues/882,labring_FastGPT,llmModels.model,S5: Generation
+https://github.com/labring/FastGPT/issues/882,labring_FastGPT,llmModels.usedInQueryExtension,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/829,labring_FastGPT,usingReRank (enable/disable flag),S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/829,labring_FastGPT,rerankModel.requestUrl,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/829,labring_FastGPT,rerankModel.requestAuth,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/776,labring_FastGPT,similarity (minimum relevance score),S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/776,labring_FastGPT,usingReRank (enable/disable flag),S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/776,labring_FastGPT,rerankModel (rerank model configuration),S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/760,labring_FastGPT,llmModels.model,S5: Generation
+https://github.com/labring/FastGPT/issues/760,labring_FastGPT,llmModels.defaultConfig.top_p,S5: Generation
+https://github.com/labring/FastGPT/issues/691,labring_FastGPT,workflow_connections,S2: Query Transformation
+https://github.com/labring/FastGPT/issues/652,labring_FastGPT,ReRankModels,S4: Post-Retrieval Processing
+https://github.com/labring/FastGPT/issues/647,labring_FastGPT,maxResponse,S5: Generation
+https://github.com/labring/FastGPT/issues/647,labring_FastGPT,defaultSystemChatPrompt,S5: Generation
+https://github.com/labring/FastGPT/issues/637,labring_FastGPT,VectorModels.model,S1: Indexing
+https://github.com/labring/FastGPT/issues/614,labring_FastGPT,llmModels.model,S5: Generation
+https://github.com/labring/FastGPT/issues/614,labring_FastGPT,llmModels.toolChoice,S5: Generation
+https://github.com/labring/FastGPT/issues/586,labring_FastGPT,VectorModels.model,S1: Indexing
+https://github.com/labring/FastGPT/issues/515,labring_FastGPT,chunkSize,S1: Indexing
+https://github.com/labring/FastGPT/issues/515,labring_FastGPT,overlapRatio,S1: Indexing
+https://github.com/labring/FastGPT/issues/338,labring_FastGPT,functionCall (in model config),S2: Query Transformation
+https://github.com/logancyang/obsidian-copilot/issues/1604,logancyang_obsidian-copilot,maxTokens,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1596,logancyang_obsidian-copilot,defaultModelKey,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1596,logancyang_obsidian-copilot,embeddingModelKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/1591,logancyang_obsidian-copilot,topP,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1591,logancyang_obsidian-copilot,thinking,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1591,logancyang_obsidian-copilot,maxTokens,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1591,logancyang_obsidian-copilot,thinking.budget_tokens,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1563,logancyang_obsidian-copilot,enableAutocomplete,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1563,logancyang_obsidian-copilot,enableWordCompletion,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1422,logancyang_obsidian-copilot,enableCustomPromptTemplating,S2: Query Transformation
+https://github.com/logancyang/obsidian-copilot/issues/1392,logancyang_obsidian-copilot,defaultModelKey,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1367,logancyang_obsidian-copilot,embeddingRequestsPerMin,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/1367,logancyang_obsidian-copilot,embeddingBatchSize,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/1270,logancyang_obsidian-copilot,numPartitions,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/1247,logancyang_obsidian-copilot,azureOpenAIApiInstanceName,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/1247,logancyang_obsidian-copilot,azureOpenAIApiDeploymentName,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/1233,logancyang_obsidian-copilot,temperature,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1233,logancyang_obsidian-copilot,context,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1161,logancyang_obsidian-copilot,Chat Model Selection,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/1138,logancyang_obsidian-copilot,numPartitions,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/1011,logancyang_obsidian-copilot,embeddingModelKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/1011,logancyang_obsidian-copilot,embeddingBatchSize,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/986,logancyang_obsidian-copilot,defaultModelKey,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/986,logancyang_obsidian-copilot,ChatModelProviders.LM_STUDIO,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/822,logancyang_obsidian-copilot,disableIndexOnMobile,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/755,logancyang_obsidian-copilot,name,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/755,logancyang_obsidian-copilot,baseUrl,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/745,logancyang_obsidian-copilot,name,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/745,logancyang_obsidian-copilot,provider,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/739,logancyang_obsidian-copilot,disableIndexOnMobile,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/705,logancyang_obsidian-copilot,embeddingModelKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/705,logancyang_obsidian-copilot,openAIApiKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/670,logancyang_obsidian-copilot,userSystemPrompt,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/640,logancyang_obsidian-copilot,embeddingModelKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/640,logancyang_obsidian-copilot,CHUNK_SIZE,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/609,logancyang_obsidian-copilot,name,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/609,logancyang_obsidian-copilot,provider,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/475,logancyang_obsidian-copilot,defaultChainType,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/475,logancyang_obsidian-copilot,indexVaultToVectorStore,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/461,logancyang_obsidian-copilot,openAIProxyBaseUrl,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/461,logancyang_obsidian-copilot,useOpenAILocalProxy,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/360,logancyang_obsidian-copilot,openAIProxyBaseUrl,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/360,logancyang_obsidian-copilot,useOpenAILocalProxy,S0: Initialization
+https://github.com/logancyang/obsidian-copilot/issues/340,logancyang_obsidian-copilot,embeddingModelKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/340,logancyang_obsidian-copilot,defaultModelKey,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/335,logancyang_obsidian-copilot,embeddingModelKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/335,logancyang_obsidian-copilot,openAIApiKey,S1: Indexing
+https://github.com/logancyang/obsidian-copilot/issues/256,logancyang_obsidian-copilot,maxTokens,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/256,logancyang_obsidian-copilot,defaultModelKey,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/144,logancyang_obsidian-copilot,includeActiveNoteAsContext,S3: Retrieval
+https://github.com/logancyang/obsidian-copilot/issues/129,logancyang_obsidian-copilot,name,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/118,logancyang_obsidian-copilot,openAIApiKey,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/104,logancyang_obsidian-copilot,userSystemPrompt,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/73,logancyang_obsidian-copilot,maxTokens,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/37,logancyang_obsidian-copilot,temperature,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/7,logancyang_obsidian-copilot,maxTokens,S5: Generation
+https://github.com/logancyang/obsidian-copilot/issues/7,logancyang_obsidian-copilot,includeActiveNoteAsContext,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1982,microsoft_graphrag,skip_workflows,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1977,microsoft_graphrag,default_chat_model.api_base,S5: Generation
+https://github.com/microsoft/graphrag/issues/1970,microsoft_graphrag,method: drift,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1936,microsoft_graphrag,global_search.reduce_max_length,S4: Post-Retrieval Processing
+https://github.com/microsoft/graphrag/issues/1876,microsoft_graphrag,prompt_tune.language,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1859,microsoft_graphrag,default_chat_model.api_base,S5: Generation
+https://github.com/microsoft/graphrag/issues/1825,microsoft_graphrag,embed_text.batch_size,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1806,microsoft_graphrag,api_base,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1804,microsoft_graphrag,community_level,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1725,microsoft_graphrag,max_tokens,S5: Generation
+https://github.com/microsoft/graphrag/issues/1725,microsoft_graphrag,streaming,S5: Generation
+https://github.com/microsoft/graphrag/issues/1715,microsoft_graphrag,default_chat_model.model,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1710,microsoft_graphrag,default_chat_model.model,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1673,microsoft_graphrag,llm.model,S5: Generation
+https://github.com/microsoft/graphrag/issues/1657,microsoft_graphrag,entity_extraction.prompt,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1642,microsoft_graphrag,query_method: drift,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1642,microsoft_graphrag,vector_store.type: azure_ai_search,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1637,microsoft_graphrag,command: update,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1620,microsoft_graphrag,llm.requests_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1620,microsoft_graphrag,llm.tokens_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1620,microsoft_graphrag,embeddings.llm.requests_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1620,microsoft_graphrag,embeddings.llm.tokens_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1601,microsoft_graphrag,entity_extraction.strategy.type: nltk,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1557,microsoft_graphrag,embeddings.llm.type,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1538,microsoft_graphrag,storage.type: blob,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1538,microsoft_graphrag,cache.type: blob,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1506,microsoft_graphrag,chunks.overlap,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1499,microsoft_graphrag,encoding_model,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1481,microsoft_graphrag,llm.api_base,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1476,microsoft_graphrag,entity_extraction.llm,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1472,microsoft_graphrag,llm.api_base,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1472,microsoft_graphrag,llm.model,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1432,microsoft_graphrag,drift_search.drift_k_followups,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1430,microsoft_graphrag,query.method,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1430,microsoft_graphrag,query.streaming,S5: Generation
+https://github.com/microsoft/graphrag/issues/1417,microsoft_graphrag,retrieval mode,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1410,microsoft_graphrag,retrieval mode,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1410,microsoft_graphrag,cluster_graph.max_cluster_size,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1390,microsoft_graphrag,update_index_storage.type,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1390,microsoft_graphrag,update_index_storage.base_dir,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1384,microsoft_graphrag,skip_workflows,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1384,microsoft_graphrag,community_reports,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1382,microsoft_graphrag,chunks.size,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1367,microsoft_graphrag,llm.model_supports_json,S5: Generation
+https://github.com/microsoft/graphrag/issues/1367,microsoft_graphrag,query.method,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1355,microsoft_graphrag,embeddings.vector_store.type,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1335,microsoft_graphrag,search.method,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/1208,microsoft_graphrag,cluster_graph.max_cluster_size,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1173,microsoft_graphrag,llm.type,S5: Generation
+https://github.com/microsoft/graphrag/issues/1137,microsoft_graphrag,input.base_dir,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1136,microsoft_graphrag,input.base_dir,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1135,microsoft_graphrag,--config,S0: Initialization
+https://github.com/microsoft/graphrag/issues/1085,microsoft_graphrag,embeddings.llm.model,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1085,microsoft_graphrag,embeddings.llm.requests_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1080,microsoft_graphrag,embeddings.llm.batch_size,S1: Indexing
+https://github.com/microsoft/graphrag/issues/1080,microsoft_graphrag,embeddings.llm.batch_max_tokens,S1: Indexing
+https://github.com/microsoft/graphrag/issues/946,microsoft_graphrag,prompt_tune,S0: Initialization
+https://github.com/microsoft/graphrag/issues/871,microsoft_graphrag,--emit,S1: Indexing
+https://github.com/microsoft/graphrag/issues/813,microsoft_graphrag,local_search.max_tokens,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/813,microsoft_graphrag,local_search.community_prop,S3: Retrieval
+https://github.com/microsoft/graphrag/issues/796,microsoft_graphrag,llm.type,S1: Indexing
+https://github.com/microsoft/graphrag/issues/793,microsoft_graphrag,skip_workflows,S0: Initialization
+https://github.com/microsoft/graphrag/issues/789,microsoft_graphrag,storage.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/789,microsoft_graphrag,storage.connection_string,S0: Initialization
+https://github.com/microsoft/graphrag/issues/789,microsoft_graphrag,storage.container_name,S0: Initialization
+https://github.com/microsoft/graphrag/issues/776,microsoft_graphrag,claim_extraction.enabled,S1: Indexing
+https://github.com/microsoft/graphrag/issues/770,microsoft_graphrag,embeddings.vector_store.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/770,microsoft_graphrag,embeddings.vector_store.db_uri,S0: Initialization
+https://github.com/microsoft/graphrag/issues/676,microsoft_graphrag,--overlay-defaults,S0: Initialization
+https://github.com/microsoft/graphrag/issues/676,microsoft_graphrag,embeddings.vector_store.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/674,microsoft_graphrag,community_reports.max_input_length,S1: Indexing
+https://github.com/microsoft/graphrag/issues/674,microsoft_graphrag,community_reports.max_length,S1: Indexing
+https://github.com/microsoft/graphrag/issues/615,microsoft_graphrag,entity_extraction.max_gleanings,S1: Indexing
+https://github.com/microsoft/graphrag/issues/613,microsoft_graphrag,entity_extraction.max_gleanings,S1: Indexing
+https://github.com/microsoft/graphrag/issues/613,microsoft_graphrag,claim_extraction.max_gleanings,S1: Indexing
+https://github.com/microsoft/graphrag/issues/599,microsoft_graphrag,storage.base_dir,S0: Initialization
+https://github.com/microsoft/graphrag/issues/599,microsoft_graphrag,reporting.base_dir,S0: Initialization
+https://github.com/microsoft/graphrag/issues/498,microsoft_graphrag,claim_extraction.enabled,S1: Indexing
+https://github.com/microsoft/graphrag/issues/492,microsoft_graphrag,llm.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/492,microsoft_graphrag,llm.api_base,S0: Initialization
+https://github.com/microsoft/graphrag/issues/492,microsoft_graphrag,embeddings.llm.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/489,microsoft_graphrag,--config,S0: Initialization
+https://github.com/microsoft/graphrag/issues/489,microsoft_graphrag,--overlay-defaults,S0: Initialization
+https://github.com/microsoft/graphrag/issues/479,microsoft_graphrag,global_search.llm_temperature,S0: Initialization
+https://github.com/microsoft/graphrag/issues/479,microsoft_graphrag,global_search.llm_top_p,S0: Initialization
+https://github.com/microsoft/graphrag/issues/466,microsoft_graphrag,llm.api_key,S0: Initialization
+https://github.com/microsoft/graphrag/issues/466,microsoft_graphrag,llm.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/466,microsoft_graphrag,llm.api_base,S0: Initialization
+https://github.com/microsoft/graphrag/issues/466,microsoft_graphrag,embeddings.llm.api_key,S0: Initialization
+https://github.com/microsoft/graphrag/issues/466,microsoft_graphrag,embeddings.llm.type,S0: Initialization
+https://github.com/microsoft/graphrag/issues/383,microsoft_graphrag,max_tokens,S5: Generation
+https://github.com/microsoft/graphrag/issues/383,microsoft_graphrag,tokens_per_minute,S0: Initialization
+https://github.com/microsoft/graphrag/issues/383,microsoft_graphrag,requests_per_minute,S0: Initialization
+https://github.com/microsoft/graphrag/issues/379,microsoft_graphrag,community_reports.llm,S1: Indexing
+https://github.com/microsoft/graphrag/issues/379,microsoft_graphrag,llm.tokens_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/367,microsoft_graphrag,llm.tokens_per_minute,S1: Indexing
+https://github.com/microsoft/graphrag/issues/55,microsoft_graphrag,chunks.overlap,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/123,OSU-NLP-Group_HippoRAG,llm_model_name,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/123,OSU-NLP-Group_HippoRAG,embedding_model_name,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/123,OSU-NLP-Group_HippoRAG,openie_mode,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/121,OSU-NLP-Group_HippoRAG,llm_base_url,S5: Generation
+https://github.com/OSU-NLP-Group/HippoRAG/issues/121,OSU-NLP-Group_HippoRAG,cache_enabled,S0: Initialization
+https://github.com/OSU-NLP-Group/HippoRAG/issues/76,OSU-NLP-Group_HippoRAG,embedding_name,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/53,OSU-NLP-Group_HippoRAG,extraction_model,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/53,OSU-NLP-Group_HippoRAG,extraction_model_name,S1: Indexing
+https://github.com/OSU-NLP-Group/HippoRAG/issues/31,OSU-NLP-Group_HippoRAG,retriever,S3: Retrieval
+https://github.com/OSU-NLP-Group/HippoRAG/issues/31,OSU-NLP-Group_HippoRAG,llm_model,S5: Generation
+https://github.com/OSU-NLP-Group/HippoRAG/issues/15,OSU-NLP-Group_HippoRAG,retriever,S3: Retrieval
+https://github.com/OSU-NLP-Group/HippoRAG/issues/6,OSU-NLP-Group_HippoRAG,retrieval_model,S3: Retrieval
+https://github.com/OSU-NLP-Group/HippoRAG/issues/6,OSU-NLP-Group_HippoRAG,checkpoint,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2794,QuivrHQ_quivr,stream,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2784,QuivrHQ_quivr,LLAMA_CLOUD_API_KEY,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2782,QuivrHQ_quivr,pool_pre_ping,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2782,QuivrHQ_quivr,pool_recycle,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2782,QuivrHQ_quivr,pool_size,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2782,QuivrHQ_quivr,expire_on_commit,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2782,QuivrHQ_quivr,autoflush,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2777,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2777,QuivrHQ_quivr,model,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2777,QuivrHQ_quivr,EMBEDDING_DIM,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2631,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2631,QuivrHQ_quivr,model,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2599,QuivrHQ_quivr,model,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2599,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2486,QuivrHQ_quivr,embedding_config,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2486,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2397,QuivrHQ_quivr,OPENAI_API_KEY,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2384,QuivrHQ_quivr,OPENAI_API_KEY,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2384,QuivrHQ_quivr,TELEMETRY_ENABLED,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2356,QuivrHQ_quivr,EMBEDDING_MODEL,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2356,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2270,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2270,QuivrHQ_quivr,model,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2267,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2267,QuivrHQ_quivr,EMBEDDING_MODEL,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2263,QuivrHQ_quivr,EMBEDDING_MODEL,S1: Indexing
+https://github.com/QuivrHQ/quivr/issues/2263,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/2204,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2204,QuivrHQ_quivr,model,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2056,QuivrHQ_quivr,model,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/2056,QuivrHQ_quivr,OLLAMA_API_BASE_URL,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/1690,QuivrHQ_quivr,max_tokens,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/1553,QuivrHQ_quivr,streaming,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/1393,QuivrHQ_quivr,OPENAI_API_KEY,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/1393,QuivrHQ_quivr,max_requests_number,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/1392,QuivrHQ_quivr,status,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/1363,QuivrHQ_quivr,OPENAI_API_KEY,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/1248,QuivrHQ_quivr,max_requests_number,S0: Initialization
+https://github.com/QuivrHQ/quivr/issues/1248,QuivrHQ_quivr,OPENAI_API_KEY,S5: Generation
+https://github.com/QuivrHQ/quivr/issues/502,QuivrHQ_quivr,BATCH_SIZE,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/2138,zylon-ai_private-gpt,use_context,S0: Initialization
+https://github.com/zylon-ai/private-gpt/issues/2138,zylon-ai_private-gpt,messages,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/1044,zylon-ai_private-gpt,MODEL_N_CTX,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/1044,zylon-ai_private-gpt,TARGET_SOURCE_CHUNKS,S3: Retrieval
+https://github.com/zylon-ai/private-gpt/issues/1040,zylon-ai_private-gpt,chunk_size,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/1040,zylon-ai_private-gpt,vectorstore.database,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/1028,zylon-ai_private-gpt,MODEL_PATH,S0: Initialization
+https://github.com/zylon-ai/private-gpt/issues/1028,zylon-ai_private-gpt,MODEL_N_CTX,S0: Initialization
+https://github.com/zylon-ai/private-gpt/issues/990,zylon-ai_private-gpt,chunk_size,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/990,zylon-ai_private-gpt,vectorstore.database,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/943,zylon-ai_private-gpt,MODEL_N_CTX,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/931,zylon-ai_private-gpt,n_gpu_layers,S0: Initialization
+https://github.com/zylon-ai/private-gpt/issues/931,zylon-ai_private-gpt,n_ctx,S0: Initialization
+https://github.com/zylon-ai/private-gpt/issues/918,zylon-ai_private-gpt,max_tokens,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/869,zylon-ai_private-gpt,vectorstore.database,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/844,zylon-ai_private-gpt,n_ctx,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/844,zylon-ai_private-gpt,max_tokens,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/621,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/567,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/567,zylon-ai_private-gpt,MODEL_TYPE,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/566,zylon-ai_private-gpt,MODEL_N_CTX,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/566,zylon-ai_private-gpt,TARGET_SOURCE_CHUNKS,S3: Retrieval
+https://github.com/zylon-ai/private-gpt/issues/565,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/565,zylon-ai_private-gpt,MODEL_TYPE,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/564,zylon-ai_private-gpt,LLAMA_EMBEDDINGS_MODEL,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/564,zylon-ai_private-gpt,EMBEDDINGS_MODEL_NAME,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/559,zylon-ai_private-gpt,MODEL_TYPE,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/557,zylon-ai_private-gpt,MODEL_TYPE,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/538,zylon-ai_private-gpt,n_threads,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/517,zylon-ai_private-gpt,llm_model,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/491,zylon-ai_private-gpt,--hide-source,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/468,zylon-ai_private-gpt,EMBEDDINGS_MODEL_NAME,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/468,zylon-ai_private-gpt,PERSIST_DIRECTORY,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/466,zylon-ai_private-gpt,MODEL_N_CTX,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/466,zylon-ai_private-gpt,TARGET_SOURCE_CHUNKS,S3: Retrieval
+https://github.com/zylon-ai/private-gpt/issues/461,zylon-ai_private-gpt,EMBEDDINGS_MODEL_NAME,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/459,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/394,zylon-ai_private-gpt,MODEL_TYPE,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/394,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/368,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/351,zylon-ai_private-gpt,MODEL_PATH,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/316,zylon-ai_private-gpt,n_threads,S5: Generation
+https://github.com/zylon-ai/private-gpt/issues/250,zylon-ai_private-gpt,EMBEDDINGS_MODEL_NAME,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/250,zylon-ai_private-gpt,PERSIST_DIRECTORY,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/220,zylon-ai_private-gpt,embedding_hf_model_name,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/218,zylon-ai_private-gpt,chunk_size,S1: Indexing
+https://github.com/zylon-ai/private-gpt/issues/218,zylon-ai_private-gpt,MODEL_N_CTX,S5: Generation
