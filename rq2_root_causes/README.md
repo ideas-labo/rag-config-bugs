@@ -27,17 +27,15 @@ This folder contains the dataset used for **RQ2: What commonly causes the config
 
 Each row pairs one issue with one configuration option. An issue involving several options appears once per option. The 994 rows cover 654 issues.
 
-| Column | Description |
-| --- | --- |
-| `issue` | URL of a single GitHub issue. |
-| `system` | Identifier of the RAG system. |
-| `option` | Configuration option name. |
-| `stage` | Pipeline stage annotated for this option in this issue, including the stage code and name (e.g., `S1: Indexing`). |
+| Column     | Description                                                                                                    |
+| ---------- | -------------------------------------------------------------------------------------------------------------- |
+| `issue`  | URL of a single GitHub issue.                                                                                  |
+| `system` | Target RAG system identifier.                                                                                  |
+| `option` | Configuration option name.                                                                                     |
+| `stage`  | Pipeline stage annotated for this option in this issue, including the stage code and name (`S0` to `S5`). |
 
 Join `system` and `issue` to `System` and `Issue URL` in `rq2_data.csv`, respectively. An option's stage can differ from the issue's root cause stage.
 
 ### Reproducing the option counts
 
 Trim leading and trailing whitespace from `option`, preserve case, and count distinct (`system`, `option`) pairs. This yields 607 options. The same name in two systems counts twice.
-
-For the stage distribution, assign each pair its most frequently annotated stage. If stages tie, choose the lowest stage number. This yields 131, 239, 25, 40, 34, and 138 options for S0 through S5, respectively.
